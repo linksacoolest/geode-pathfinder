@@ -1,0 +1,17 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "bolder.pathfinder",
+  "name": "Pathfinder",
+  "version": "v2.0.1",
+  "developer": "Bolder",
+  "description": "Finds and executes a deathless path through a level with toggleable Auto Safe Mode.",
+  "dependencies": {
+    "geode.node-ids": "v1.23.0"
+  }
+}
